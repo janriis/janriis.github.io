@@ -1,0 +1,146 @@
+[
+  {
+    "id": "2131003336094544313",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/2131003336094544313",
+    "date": "2026-12-10T12:29:22.000Z",
+    "text": "Some jobs come back every week. Set them up as automations in Phlos and let a Phlo run them, instead of starting the same thread by hand again. https://neuphlo.com/download"
+  },
+  {
+    "id": "2131003319208325369",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/2131003319208325369",
+    "date": "2026-12-10T12:29:18.000Z",
+    "text": "One Phlo finishes the spec and hands it to the next, which picks up the code. You don't copy context between chats. https://neuphlo.com/download"
+  },
+  {
+    "id": "2130695768063291604",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/2130695768063291604",
+    "date": "2026-12-09T16:07:12.000Z",
+    "text": "Two bugs and a small feature at the same time. In Phlos every Code thread runs in its own copy of the code, so they don't trip over each other. When a branch is merged, Phlos cleans it up. Download for Mac: https://neuphlo.com/download"
+  },
+  {
+    "id": "7536313955825123328",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_claudecode-devtools-aiagents-activity-7536313955825123328-DN2s",
+    "date": "2026-12-09T06:21:05.010Z",
+    "text": "One room. Four Phlos. Each with one job.\n\nThis is a walkthrough of the Phlos app with real screens and demo data:\n\nLeady handles the leads.\nTasky turns the plan into work items you can assign.\nBuggy takes the bugs.\nSpiky runs a Code thread that ends in a pull request.\n\nYou stay in the same room and see what each of them is doing, and the work shows up where you already track it.\n\nPhlos runs on your Mac with your own Claude Code sign-in, and your keys stay on your machine.\n\nDownload for Mac: neuphlo.com/download\n\n#ClaudeCode #DevTools #AIagents"
+  },
+  {
+    "id": "2130547530920325233",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/2130547530920325233",
+    "date": "2026-12-09T06:18:09.000Z",
+    "text": "One room, four Phlos, one job each.\n\nLeady handles leads. Tasky turns the plan into work items. Buggy takes the bugs. Spiky runs a Code thread that ends in a pull request.\n\nReal screens from the Phlos app, demo data.\nDownload for Mac: https://neuphlo.com/download https://x.com/JanRiisSrensen1/status/2130547530920325233/video/1"
+  },
+  {
+    "id": "2130358751441903766",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/2130358751441903766",
+    "date": "2026-12-08T17:48:01.000Z",
+    "text": "Hit your Claude Code limit at 9 pm with the fix half done?\n\nIn Phlos you click Resume at reset. The thread continues on its own when the limit resets, and you review the diff in the morning.\n\nRuns on your Mac with your own Claude Code sign-in.\n\nDownload for Mac: http://neuphlo.com/download"
+  },
+  {
+    "id": "7536072484337668096",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_download-phlos-for-mac-and-linux-neuphlo-activity-7536072484337668096-gxeR",
+    "date": "2026-12-08T14:21:33.720Z",
+    "text": "Meet Phlos.\n\nPhlos is the Neuphlo app for your computer. It puts your team, your AI agents and your code in one app.\n\nThe AI agents are called Phlos. A Phlo is an AI teammate with its own name and role. People and Phlos share the same Rooms, Work, Pages and Code, so everyone sees the same context.\n\nThree things you can do in Phlos today:\n\nAsk your Phlo in plain words. It can read your calendar and answer with the day's agenda, or turn a bug into a Work item with an owner.\n\nLet your Phlo start a Code thread. It runs the coding agents you already use, like Claude Code or Codex, on your computer. You watch it work and review the diff and the pull request without leaving Phlos.\n\nDecide together in a Room. A decision there becomes Work with an owner, a person or a Phlo, and a Page keeps the write-up.\n\nPhlos is built for small teams that ship software.\n\nYour Phlos run on your computer, with the AI you choose. Your provider keys stay on your device, in the system's secret store.\n\nDownload for Mac: Neuphlo.com/download\n\n#Neuphlo #Phlos #AIagents"
+  },
+  {
+    "id": "2130298111457157610",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/2130298111457157610",
+    "date": "2026-12-08T13:47:03.000Z",
+    "text": "Meet Phlos: your team, your AI agents and your code in one app for your computer.\n\nAsk a Phlo, an AI teammate, in plain words. It reads your calendar, files Work items and starts Code threads with agents like Claude Code or Codex.\n\nDownload for Mac: https://Neuphlo.com/download"
+  },
+  {
+    "id": "7475895729807421440",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_neuphlo-apple-publicbeta-activity-7475895729807421440-P6hE",
+    "date": "2026-06-25T13:00:37.393Z",
+    "text": "Neuphlo is now native on Mac, iPhone, and iPad.\n\nOne TestFlight invite. Three devices. About a minute to get started.\nYour workspace travels with you now. Whether you're at your desk or away from it, everything is in one place.\n\nThis is a public beta, that includes creation and handling of tasks only, so we're still shaping it. If you try it and take a few minutes to send us your thoughts at help@neuphlo.com,  we'll give you 3 months of Neuphlo Plus to thank you for your feedback.\nThe full experience of Neuphlo can already be had at neuphlo.com with the option of BYOM as well as self-hosting.\n\nGo to neuphlo.com/download to try the app already today.\n\n#Neuphlo #Apple #PublicBeta"
+  },
+  {
+    "id": "2069014769843961935",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2069014769843961935",
+    "date": "2026-06-22T11:08:56.000Z",
+    "text": "Neuphlo:Agentic project- and task management https://www.fazier.com/posts/launches/neuphlo via @FazierHQ"
+  },
+  {
+    "id": "2068955747942084654",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2068955747942084654",
+    "date": "2026-06-22T07:14:24.000Z",
+    "text": "We are launching Neuphlo as a native app this week. stay tuned at http://neuphlo.com.\n\n#EuropeanTech, #SelfHosting, #AgenticWorkflow https://x.com/NeuphloDK/status/2068955747942084654/video/1"
+  },
+  {
+    "id": "7474687666526248961",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_neuphlo-productivitytools-europeantech-activity-7474687666526248961-2ck9",
+    "date": "2026-06-22T05:00:12.662Z",
+    "text": "Within this week, we are launching Neuphlo as a native app for Mac and IOS, giving you the option of using Neuphlo on the move. If you haven't tried Neuphlo yet, sign up for the free version at: Neuphlo.com\n\n#Neuphlo #ProductivityTools #EuropeanTech #PrivacyFirst #NativeApp"
+  },
+  {
+    "id": "7471093532125016064",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_ai-agents-productivity-activity-7471093532125016064-puok",
+    "date": "2026-06-12T06:58:24.239Z",
+    "text": "This is Neuphlo with agents that plan and run real work, with you in control.\n\nHere's the workflow:\n\n🧠 Agents plan the work. Give Neuphlo a goal and it gathers context from your workspace, tasks, projects, knowledge base, and turns it into a clear, structured plan.\n\n✅ You review and approve. Nothing happens behind your back. You see the full plan (like a 3-week launch roadmap, milestones, owners and risks included) and approve before anything runs.\n\n⚡ Self-host with one command. Your data, your infrastructure. Spin up Neuphlo on your own domain in a few minutes.\n\nLess time managing work. More time doing it.\n\nSee it in action 👉 https://neuphlo.com\n\n#AI #Agents #Productivity #SelfHosted #Neuphlo"
+  },
+  {
+    "id": "7468549674606579712",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_use-cases-neuphlo-activity-7468549674606579712-vrFp",
+    "date": "2026-06-05T06:30:01.322Z",
+    "text": "For those of you who wonder if Neuphlo is the right fit for your team, we've published a series of use-case whitepapers,  each one a guided tour of how a specific team works in Neuphlo, with real screenshots from the product:\n\n→ Software & product teams, sprints, bugs and launches, with agents on the board \n→ Customer support, triage with live Intercom context and a help center that updates itself \n→ Marketing & content, AI drafting with grounding, an approval gate and analytics in the loop \n→ QA & test consultancies, decision tables, BVA and pairwise as living, structured test design \n→ Team knowledge & onboarding. documentation written from real work, and a guide agent for every new hire\n\nEach paper is a ten-minute read: the workflow, the agents involved, and how it stays governed and private, including running everything on your own infrastructure with your own AI model (BYOM).\n\n👉 𝗗𝗼𝘄𝗻𝗹𝗼𝗮𝗱 𝘁𝗵𝗲 𝘂𝘀𝗲 𝗰𝗮𝘀𝗲𝘀 𝗳𝗼𝗿 𝗳𝗿𝗲𝗲: https://lnkd.in/egv2bjsk\n\nFind the one that matches your team, no form-filling marathon, just the paper.\n\nIf you read one and think \"that's almost us, but…\", tell us in the comments. The next papers in the series will come from exactly those conversations.\n\n#Productivity #AIAgents #SaaS #UseCases #SelfHosting #HostedInEurope #BuiltInDenmark"
+  },
+  {
+    "id": "1748435709353206093",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/1748435709353206093",
+    "date": "2024-01-19T20:02:12.000Z",
+    "text": "A Buffet of Testing Possibilities: Mastering Pairwise Testing 🥘📊 https://youtu.be/Cmjpq2SZPjI?si=aYNKcqldSQGARbTY via @YouTube"
+  },
+  {
+    "id": "1732996425359794628",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/1732996425359794628",
+    "date": "2023-12-08T05:31:59.000Z",
+    "text": "Next Gen Testing with ChatGPT https://youtu.be/pkvQ3w4B8fw?si=6xAVwSalUF9IxIBL via @YouTube\nOn a quest to discover what AI can do for us in software testing"
+  },
+  {
+    "id": "1724369480753479805",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/1724369480753479805",
+    "date": "2023-11-14T10:11:36.000Z",
+    "text": "Tips to a more ADHD friendly workplace   Part 2 https://youtu.be/tBJSN54f178?si=WDSG-BXECmtMNW4e via @YouTube"
+  },
+  {
+    "id": "1714610046317818095",
+    "platform": "x",
+    "account": "jan",
+    "url": "https://x.com/JanRiisSrensen1/status/1714610046317818095",
+    "date": "2023-10-18T11:51:05.000Z",
+    "text": "Created a closed group for neurodivergent test professionals. \n#Neurodivergent, #ADHD,#autism,#softwaretesting\n\n https://m.facebook.com/groups/726167689338283/?ref=share"
+  }
+]
