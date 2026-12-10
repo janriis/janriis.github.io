@@ -1,0 +1,50 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const entries = (await getCollection('projects')).sort(
+  (a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title),
+);
+const projects = await Promise.all(
+  entries.map(async (entry) => ({ entry, Content: (await render(entry)).Content })),
+);
+---
+
+<BaseLayout title="Projects" description="Projects and apps.">
+  <h1>Projects &amp; apps</h1>
+  {projects.length === 0 && <p>No projects yet.</p>}
+  <ul class="cards">
+    {
+      projects.map(({ entry, Content }) => (
+        <li class="card">
+          <h3>{entry.data.title}</h3>
+          <p>{entry.data.description}</p>
+          <div class="prose">
+            <Content />
+          </div>
+          {entry.data.tags.length > 0 && (
+            <ul class="tags" aria-label="Tags">
+              {entry.data.tags.map((tag) => (
+                <li>{tag}</li>
+              ))}
+            </ul>
+          )}
+          {(entry.data.url || entry.data.repo) && (
+            <ul class="link-row">
+              {entry.data.url && (
+                <li>
+                  <a href={entry.data.url}>Visit</a>
+                </li>
+              )}
+              {entry.data.repo && (
+                <li>
+                  <a href={entry.data.repo}>Source</a>
+                </li>
+              )}
+            </ul>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</BaseLayout>

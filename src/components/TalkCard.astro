@@ -1,0 +1,41 @@
+---
+import type { Talk } from '../lib/talks';
+import { formatDate, isoDate } from '../lib/format';
+
+interface Props {
+  talk: Talk;
+}
+const { talk } = Astro.props;
+const { title, event, city, date, coPresenters, slides, video } = talk.data;
+---
+
+<li class="card">
+  <h3>{title}</h3>
+  <p class="meta">
+    {event}, {city} ·
+    {
+      date ? (
+        <time datetime={isoDate(date)}>{formatDate(date)}</time>
+      ) : (
+        <span class="todo">TODO: date to be confirmed</span>
+      )
+    }
+  </p>
+  {coPresenters.length > 0 && <p class="meta">With {coPresenters.join(', ')}</p>}
+  {
+    (slides || video) && (
+      <ul class="link-row">
+        {slides && (
+          <li>
+            <a href={slides}>Slides</a>
+          </li>
+        )}
+        {video && (
+          <li>
+            <a href={video}>Video</a>
+          </li>
+        )}
+      </ul>
+    )
+  }
+</li>

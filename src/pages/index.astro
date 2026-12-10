@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../lib/site';
+---
+
+<BaseLayout>
+  <h1>Hi, I'm {SITE_TITLE}</h1>
+  <p class="lede todo">TODO: Jan's intro — one or two sentences on who you are and what you do.</p>
+  <ul class="link-row">
+    <li><a href="/about/">About me</a></li>
+    <li><a href="/talks/">Talks</a></li>
+    <li><a href="/projects/">Projects &amp; apps</a></li>
+    <li><a href="/blog/">Blog</a></li>
+  </ul>
+</BaseLayout>
