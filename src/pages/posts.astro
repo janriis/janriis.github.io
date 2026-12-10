@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ACCOUNT_LABEL, PLATFORM_LABEL, excerpt, getPosts } from '../lib/posts';
+import { formatDate } from '../lib/format';
+import { LINKS } from '../lib/site';
+
+const posts = getPosts();
+
+const platformFilters = [
+  { value: 'all', label: 'All' },
+  { value: 'x', label: 'X' },
+  { value: 'linkedin', label: 'LinkedIn' },
+];
+const accountFilters = [
+  { value: 'all', label: 'All' },
+  { value: 'jan', label: 'Jan' },
+  { value: 'neuphlo', label: 'Neuphlo' },
+];
+---
+
+<BaseLayout
+  title="Posts"
+  description="Posts from Jan and Neuphlo on X and LinkedIn."
+>
+  <h1>Posts</h1>
+  <p class="lede">
+    Recent posts from Jan and from Neuphlo on
+    <a href={LINKS.x} rel="noopener noreferrer">X</a> and
+    <a href={LINKS.linkedin} rel="noopener noreferrer">LinkedIn</a>.
+  </p>
+
+  {
+    posts.length > 0 && (
+      <div class="post-filters" data-post-filters hidden>
+        <div class="filter-group" role="group" aria-labelledby="filter-platform">
+          <span class="filter-label" id="filter-platform">
+            Platform
+          </span>
+          {platformFilters.map((f) => (
+            <button type="button" class="filter-btn" data-filter="platform" data-value={f.value} aria-pressed={f.value === 'all' ? 'true' : 'false'}>
+              {f.label}
+            </button>
+          ))}
+        </div>
+        <div class="filter-group" role="group" aria-labelledby="filter-account">
+          <span class="filter-label" id="filter-account">
+            Account
+          </span>
+          {accountFilters.map((f) => (
+            <button type="button" class="filter-btn" data-filter="account" data-value={f.value} aria-pressed={f.value === 'all' ? 'true' : 'false'}>
+              {f.label}
+            </button>
+          ))}
+        </div>
+        <p class="filter-status meta" role="status" aria-live="polite" data-post-status />
+      </div>
+    )
+  }
+
+  <p class="posts-empty" data-post-empty hidden={posts.length > 0}>No posts yet.</p>
+
+  {
+    posts.length > 0 && (
+      <ul class="cards post-list" data-post-list>
+        {posts.map((post) => {
+          const platform = PLATFORM_LABEL[post.platform];
+          const account = ACCOUNT_LABEL[post.account];
+          const date = formatDate(new Date(post.date));
+          return (
+            <li class="card post" data-platform={post.platform} data-account={post.account}>
+              <p class="meta post-meta">
+                <span class="post-account">{account}</span> · <span class="post-platform">{platform}</span> ·{' '}
+                <time datetime={post.date}>{date}</time>
+              </p>
+              <p class="post-text">{excerpt(post.text)}</p>
+              <p class="post-link">
+                <a href={post.url} rel="noopener noreferrer" aria-label={`View on ${platform} (post by ${account}, ${date})`}>
+                  View on {platform}
+                </a>
+              </p>
+            </li>
+          );
+        })}
+      </ul>
+    )
+  }
+
+  <script is:inline>
+    // Progressive enhancement: without JavaScript the full list above is shown.
+    (function () {
+      var controls = document.querySelector('[data-post-filters]');
+      var list = document.querySelector('[data-post-list]');
+      if (!controls || !list) return;
+      var cards = Array.prototype.slice.call(list.children);
+      var empty = document.querySelector('[data-post-empty]');
+      var status = controls.querySelector('[data-post-status]');
+      var buttons = Array.prototype.slice.call(controls.querySelectorAll('[data-filter]'));
+      var state = { platform: 'all', account: 'all' };
+
+      function apply() {
+        var shown = 0;
+        cards.forEach(function (card) {
+          var match =
+            (state.platform === 'all' || card.getAttribute('data-platform') === state.platform) &&
+            (state.account === 'all' || card.getAttribute('data-account') === state.account);
+          card.hidden = !match;
+          if (match) shown++;
+        });
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(state[b.getAttribute('data-filter')] === b.getAttribute('data-value')));
+        });
+        empty.hidden = shown > 0;
+        list.hidden = shown === 0;
+        status.textContent = shown === 1 ? 'Showing 1 post.' : 'Showing ' + shown + ' posts.';
+      }
+
+      controls.addEventListener('click', function (event) {
+        var btn = event.target.closest('[data-filter]');
+        if (!btn) return;
+        state[btn.getAttribute('data-filter')] = btn.getAttribute('data-value');
+        apply();
+      });
+
+      controls.hidden = false;
+      apply();
+    })();
+  </script>
+</BaseLayout>

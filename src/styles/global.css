@@ -301,3 +301,63 @@ a:hover {
     scroll-behavior: auto;
   }
 }
+
+/* Posts page */
+.post-filters[hidden],
+.posts-empty[hidden],
+.post-list[hidden],
+.post[hidden] {
+  display: none;
+}
+.post-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin: 1.5rem 0 1rem;
+}
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.filter-label {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-right: 0.25rem;
+}
+.filter-btn {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.2rem 0.8rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.filter-btn:hover {
+  border-color: var(--accent);
+}
+.filter-btn[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 700;
+}
+.filter-status {
+  flex-basis: 100%;
+  margin: 0;
+}
+.post-account {
+  font-weight: 700;
+  color: var(--text);
+}
+.post-text {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.post-link {
+  margin-top: 0.5rem;
+}
