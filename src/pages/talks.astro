@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TalkCard from '../components/TalkCard.astro';
+import { getTalkGroups } from '../lib/talks';
+
+const { upcoming, past, undated } = await getTalkGroups();
+const hasAny = upcoming.length + past.length + undated.length > 0;
+---
+
+<BaseLayout title="Talks" description="Conference talks and presentations.">
+  <h1>Talks</h1>
+  {!hasAny && <p>No talks yet.</p>}
+
+  {
+    (upcoming.length > 0 || undated.length > 0) && (
+      <section aria-labelledby="upcoming">
+        <h2 id="upcoming">Upcoming</h2>
+        <ul class="cards">
+          {upcoming.map((talk) => <TalkCard talk={talk} />)}
+          {undated.map((talk) => <TalkCard talk={talk} />)}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    past.length > 0 && (
+      <section aria-labelledby="past">
+        <h2 id="past">Past</h2>
+        <ul class="cards">{past.map((talk) => <TalkCard talk={talk} />)}</ul>
+      </section>
+    )
+  }
+</BaseLayout>
