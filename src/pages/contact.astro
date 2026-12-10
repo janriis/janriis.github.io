@@ -16,15 +16,9 @@ const profiles = [
     {
       profiles.map((profile) => (
         <li>
-          {profile.url ? (
-            <a href={profile.url} rel="me">
-              {profile.name}
-            </a>
-          ) : (
-            <>
-              {profile.name} <span class="todo">TODO: Jan's {profile.name} URL</span>
-            </>
-          )}
+          <a href={profile.url} rel="me">
+            {profile.name}
+          </a>
         </li>
       ))
     }
