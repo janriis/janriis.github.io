@@ -10,7 +10,7 @@ const projects = await Promise.all(
 );
 ---
 
-<BaseLayout title="Projects" description="Projects and apps.">
+<BaseLayout wide title="Projects" description="Projects and apps.">
   <h1>Projects &amp; apps</h1>
   {projects.length === 0 && <p>No projects yet.</p>}
   <ul class="cards">
