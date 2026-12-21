@@ -1,5 +1,389 @@
 [
   {
+    "id": "2134750874203222497",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2134750874203222497",
+    "date": "2026-12-20T20:40:44.000Z",
+    "text": "Building Phlos in public from Denmark: one app where your team and your AI agents work in the same Room. What are you building right now?"
+  },
+  {
+    "id": "7539962814489247744",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_devtools-codingagents-softwaredevelopment-activity-7539962814489247744-Mug1",
+    "date": "2026-12-19T08:00:20.708Z",
+    "text": "One bug, four apps.\n\nYou discuss it in chat. Then you copy it into a ticket, paste it to a terminal agent, and write the notes in a doc. By the time the fix is ready, the context sits in four places.\n\nIn Phlos, the Neuphlo app for your computer, the same bug stays in one app.\n\nIn a Room, ask your Phlo to turn the bug into a Work item. Every item has a status, a type and an owner, a person or a Phlo.\n\nA Code thread makes the change with a coding agent you already use, like Claude Code, Codex or Pi. The diff sits beside the thread.\n\nCheck the diff and the pull request without leaving Phlos, then keep the write-up in a Page.\n\nFrom a bug in a Room to a reviewed diff, in one app.\n\nDownload Phlos for Mac or Linux: https://lnkd.in/eFJddSnr\n\nEvery new workspace starts with a 14-day trial, with no card and no automatic charge.\n\n#DevTools #CodingAgents #SoftwareDevelopment"
+  },
+  {
+    "id": "2133859768489894016",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133859768489894016",
+    "date": "2026-12-18T09:39:48.000Z",
+    "text": "For a quick CSS fix you want the agent on your current checkout so the dev server reloads. For a refactor you want a new worktree. In Phlos you pick per Code thread. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=worktree-choice"
+  },
+  {
+    "id": "2133859756485837186",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133859756485837186",
+    "date": "2026-12-18T09:39:45.000Z",
+    "text": "You talk through a bug in chat, copy it into a ticket, paste it to a terminal agent, then write notes in a doc. Phlos keeps Rooms, Work, Code and Pages in one app. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=one-app-flow"
+  },
+  {
+    "id": "2133859688676528605",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133859688676528605",
+    "date": "2026-12-18T09:39:29.000Z",
+    "text": "Friday afternoon and your repo still has six leftover branches from merged agent tasks. In Phlos, parallel Code threads run in separate copies, and merged branches get cleaned up. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=merged-branch-cleanup"
+  },
+  {
+    "id": "2133859675468657101",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133859675468657101",
+    "date": "2026-12-18T09:39:26.000Z",
+    "text": "A new coding agent drops and you want to try it today. Phlos runs Claude Code, Codex and Pi from your own installs, plus any agent in the Agent Client Protocol (ACP) registry. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=acp-registry"
+  },
+  {
+    "id": "2133859661862314302",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133859661862314302",
+    "date": "2026-12-18T09:39:23.000Z",
+    "text": "A new AI tool asks you to paste your API key into a web dashboard. In Phlos your provider keys stay on your device in the system's secret store. Neuphlo never sees your keys. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=keys-on-device"
+  },
+  {
+    "id": "2133859645043155243",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133859645043155243",
+    "date": "2026-12-18T09:39:19.000Z",
+    "text": "Friday afternoon and your local repo has six leftover branches and worktree folders from agent tasks you merged on Tuesday. In Phlos, parallel Code threads run in separate copies of your code, and merged branches get cleaned up for you."
+  },
+  {
+    "id": "2133804651866669099",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133804651866669099",
+    "date": "2026-12-18T06:00:47.000Z",
+    "text": "A new model came out this morning and you want to try it on your bug triage Phlo, not on everything. In Phlos you choose the model per Phlo and can switch any time, on the AI you already pay for. No token markup."
+  },
+  {
+    "id": "2133442984385352150",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133442984385352150",
+    "date": "2026-12-17T06:03:39.000Z",
+    "text": "You ship software with a small team and want to try people and AI agents in one place for real, not as a side experiment on someone's laptop. Neuphlo runs pilots for small teams. Tell us what you want to try: info@neuphlo.com"
+  },
+  {
+    "id": "2133442981042454573",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133442981042454573",
+    "date": "2026-12-17T06:03:38.000Z",
+    "text": "The agent says it is done. Before you believe it, you want to see exactly which files changed and how. In Phlos the diff sits beside the Code thread, file by file, so you check the change before you open the PR. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=diff-review"
+  },
+  {
+    "id": "7539192953962012672",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_softwaretesting-aiagents-devtools-activity-7539192953962012672-u2uV",
+    "date": "2026-12-17T05:01:11.655Z",
+    "text": "Two bug fixes and a small feature, all due the same afternoon.\n\nYou could hand all three to one agent and review one big change at the end. Or run them one at a time and wait.\n\nIn Phlos you start a Code thread for each. Every thread can run in its own worktree, so the three changes don't collide in the same checkout.\n\nWhile they work, the diff sits beside each thread. You open the first bug fix, check what changed, and move on to the next. The feature gets its own review instead of hiding in a larger diff.\n\nThat matters most for whoever tests it. Each change can be tested on its own, and a failing test points to one thread, not three.\n\nThe agents are the ones you already use. Phlos runs Claude Code, Codex, Pi and more from your own installs, signed in as you.\n\nSee how Code works in Phlos: https://lnkd.in/eEMCtHcv\n\n#SoftwareTesting #AIagents #DevTools"
+  },
+  {
+    "id": "2133097251366920420",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133097251366920420",
+    "date": "2026-12-16T07:09:50.000Z",
+    "text": "The launch moved twice, three PRs merged, and now someone has to write up what actually shipped. Ask your Phlo to do it in a Page. It already sees the Room where the date changed and the Work behind it, so it starts from the real thing. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=launch-brief"
+  },
+  {
+    "id": "2133097245067096356",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133097245067096356",
+    "date": "2026-12-16T07:09:48.000Z",
+    "text": "You moved your dev setup to an ARM machine running Ubuntu, and half your tools still only ship for x86. Phlos comes as a .deb for Linux ARM64 as well as AMD64, Ubuntu 24.04 or later, installed with apt. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=linux-arm"
+  },
+  {
+    "id": "2133097238368763912",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133097238368763912",
+    "date": "2026-12-16T07:09:47.000Z",
+    "text": "Your work Mac warns about apps from unknown developers, and IT wants to know what you are installing. Phlos for Mac is signed by Neuphlo and notarized by Apple, one app for both Apple silicon and Intel. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=notarized-mac"
+  },
+  {
+    "id": "2133097231393628251",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133097231393628251",
+    "date": "2026-12-16T07:09:45.000Z",
+    "text": "Five Phlos in one Room and they all blur together when you skim the conversation. In Phlos each Phlo gets its own shape and colour, like a coral Bell or a teal Pebble, so you spot Forge before you read the name. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=phlo-look"
+  },
+  {
+    "id": "2133097219750244557",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2133097219750244557",
+    "date": "2026-12-16T07:09:42.000Z",
+    "text": "Your designer has no Claude or Codex account but still wants to ask the team's Phlo a question. If your agent signs in with an API key and your computer serves the workspace, it can answer for teammates too. A subscription sign-in stays yours. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=api-key-agent"
+  },
+  {
+    "id": "7538857916271919104",
+    "platform": "linkedin",
+    "account": "neuphlo",
+    "url": "https://www.linkedin.com/posts/neuphlo_aiagents-softwaredevelopment-devtools-activity-7538857916271919104-sBpp",
+    "date": "2026-12-16T06:49:52.444Z",
+    "text": "The launch moved to Thursday. By Monday, half the team still planned for Tuesday.\n\nThe decision lived in a chat thread. The board, the code and the release notes found out later, if at all.\n\nThis is how the same change runs in Phlos, using the example on our site.\n\nFreja moves the 2.0 launch to Thursday in the Room. Atlas, the Room's Lead Phlo, locks the date and turns it into Work with a status and an owner.\n\nA Code thread makes the change in lumen-web and runs the tests. The diff and the pull request sit beside the thread, so the review happens in the same place.\n\nThe launch brief in Pages keeps the checklist and what ships.\n\nOne decision, followed from the Room to the release notes, without anyone copying it between tools.\n\nA Phlo is an AI teammate with its own name and role. It runs on the coding agents you already use, like Claude Code, Codex or Pi, and acts only with the permissions of the person who asked.\n\nThe whole flow is on neuphlo.com: https://lnkd.in/eX_gb2DY\n\n#AIagents #SoftwareDevelopment #DevTools"
+  },
+  {
+    "id": "2132723592534077758",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132723592534077758",
+    "date": "2026-12-15T06:25:03.000Z",
+    "text": "You want the agent to look at the failing test and use your test writing skill, without pasting either into the chat. In Phlos you type @ for a file, $ for a skill and / for a command, right in the message. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=composer-shortcuts"
+  },
+  {
+    "id": "2132723505548415450",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132723505548415450",
+    "date": "2026-12-15T06:24:42.000Z",
+    "text": "You switch to your editor while the Phlo works through the review comments, and forget to look back for an hour. Phlos tells you when a reply or a workspace update needs you, in the app and on your desktop. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=notifications"
+  },
+  {
+    "id": "2132723494949388539",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132723494949388539",
+    "date": "2026-12-15T06:24:39.000Z",
+    "text": "The agent is testing your checkout flow on staging and stops at a sign-in page asking for a 2FA code. In Phlos you and your Phlo use the same browser tabs, so you take control of that tab and type the code yourself. https://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=take-control"
+  },
+  {
+    "id": "2132361933126840592",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132361933126840592",
+    "date": "2026-12-14T06:27:56.000Z",
+    "text": "Last week someone asked an AI chat for a plan to fix the retry logic. Good answer. Nobody can find it now. When a Phlo does the work in Neuphlo, the result lands as Work, a Page or a code change the team can track, not in one person's chat history.\n\nhttps://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=findable-results"
+  },
+  {
+    "id": "2132361916613800074",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132361916613800074",
+    "date": "2026-12-14T06:27:52.000Z",
+    "text": "Two minutes before stand-up and you have no idea what the rest of the day looks like. Ask your Phlo what's on your calendar today and get your meetings back as a list, in time order. Add Google Calendar if you want it.\n\nhttps://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=calendar-ask"
+  },
+  {
+    "id": "2132361908539756716",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132361908539756716",
+    "date": "2026-12-14T06:27:51.000Z",
+    "text": "One Phlo drafts your own weekly notes. Another triages bugs for the whole team. The first should stay yours, the second should be everyone's. In Neuphlo you share a Phlo with the team or keep it to yourself.\n\nhttps://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=shared-phlo"
+  },
+  {
+    "id": "2132361892572144117",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132361892572144117",
+    "date": "2026-12-14T06:27:47.000Z",
+    "text": "Your new designer's work laptop won't let them install apps. They can still join. Rooms, conversations, Work, Pages, Calendar and Today work in the browser, while the rest of the team runs Code and the shared browser in Phlos.\n\nhttps://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=browser-access"
+  },
+  {
+    "id": "2132361875752964554",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132361875752964554",
+    "date": "2026-12-14T06:27:43.000Z",
+    "text": "Somewhere in the workspace is the Page with last month's release checklist. You remember the word checklist and nothing else. Press ⌘K in Phlos, type it and jump straight to the Page. Same for a Phlo, a Room, a Work item or a person.\n\nhttps://neuphlo.com/download?utm_source=x&utm_medium=social&utm_campaign=cmd-k"
+  },
+  {
+    "id": "2132068714979672172",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132068714979672172",
+    "date": "2026-12-13T11:02:48.000Z",
+    "text": "One Phlo is Reading. Another is Running the tests. A third says Needs you. Each Phlo picks up a small tool for the job, so one look tells you who is busy, who is done and who needs you. Try it yourself under Meet the Phlos: https://neuphlo.com/?utm_source=x&utm_medium=social&utm_campaign=meet-the-phlos"
+  },
+  {
+    "id": "2132042229543768421",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132042229543768421",
+    "date": "2026-12-13T09:17:33.000Z",
+    "text": "You want three AI teammates in the workspace but not three more seats on the bill. In Neuphlo only human members are billed. Phlos are free, and they run on the AI you already pay for, with no token markup. https://neuphlo.com/download"
+  },
+  {
+    "id": "2132042220924465499",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132042220924465499",
+    "date": "2026-12-13T09:17:31.000Z",
+    "text": "Mid stand-up someone mentions the date picker shows the wrong time zone. Instead of a sticky note, you tell your Phlo in plain words to file it for the teammate who owns it. It lands as Work with an owner and a status. https://neuphlo.com/download"
+  },
+  {
+    "id": "2132042212519096406",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132042212519096406",
+    "date": "2026-12-13T09:17:29.000Z",
+    "text": "Half your team swears by Claude Code, the other half by Codex, and someone just started on Kiro. Phlos runs Claude Code, Codex, Pi, Antigravity, Grok, Kiro and any agent in the ACP registry, each with your own install and sign-in. https://neuphlo.com/download"
+  },
+  {
+    "id": "2132042195326660817",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132042195326660817",
+    "date": "2026-12-13T09:17:25.000Z",
+    "text": "A teammate asks why the Phlo wrote the release notes so differently this week. In Phlos you choose the runtime and model for each Phlo, and everyone can see which model and computer it uses. No guessing. https://neuphlo.com/download"
+  },
+  {
+    "id": "2132042190884905372",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2132042190884905372",
+    "date": "2026-12-13T09:17:24.000Z",
+    "text": "Four agents running across two repos and you keep clicking into each thread to see if anything is stuck. In Phlos every Phlo shows what it is doing, so one look tells you who is busy, who is done and who needs you. https://neuphlo.com/download"
+  },
+  {
+    "id": "2131775854157935056",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131775854157935056",
+    "date": "2026-12-12T15:39:04.000Z",
+    "text": "Monday, 9:00. Coffee, and the usual question: what happened since Friday? Today in Phlos puts updates for you, your Work and what is coming up on one page, before you open a single thread. https://neuphlo.com/download"
+  },
+  {
+    "id": "2131775801632707028",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131775801632707028",
+    "date": "2026-12-12T15:38:52.000Z",
+    "text": "Third new AI chat this week, third time you paste the same paragraph about what the project is. A Phlo already sees your Rooms, Work and Pages, so you ask the question and skip the briefing. https://neuphlo.com/download"
+  },
+  {
+    "id": "2131775478109176250",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131775478109176250",
+    "date": "2026-12-12T15:37:35.000Z",
+    "text": "Your newest teammate asks the Phlo to clean up the staging config. It can only touch what they can touch. In Neuphlo a Phlo acts with the permissions of the person who asked, and every change is recorded, so you can see who asked for what. https://neuphlo.com/download"
+  },
+  {
+    "id": "2131483422367367510",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131483422367367510",
+    "date": "2026-12-11T20:17:03.000Z",
+    "text": "A team of five on Neuphlo Team costs €60 a month. About one team lunch.\n\nAdd as many Phlos as the work needs. They don't count as members, so the price stays the same.\n\nhttps://neuphlo.com/pricing"
+  },
+  {
+    "id": "2131465420003492168",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131465420003492168",
+    "date": "2026-12-11T19:05:31.000Z",
+    "text": "A coffee costs more than trying Neuphlo.\n\nEvery new workspace gets a 14-day trial. No card, no automatic charge. When it ends, your workspace stays readable and your data is kept until you choose a plan.\n\nhttps://neuphlo.com/download"
+  },
+  {
+    "id": "2131465360008196311",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131465360008196311",
+    "date": "2026-12-11T19:05:17.000Z",
+    "text": "Pay Neuphlo yearly and you get 2 months free.\n\nSolo is €80 a year. Team is €120 a year per person.\n\nAbout what a streaming plan costs per month, and your Phlos cost nothing extra.\n\nhttps://neuphlo.com/pricing"
+  },
+  {
+    "id": "2131465289506173066",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131465289506173066",
+    "date": "2026-12-11T19:05:00.000Z",
+    "text": "Neuphlo Team is €12 per human member a month. Phlos are free.\n\nAdd a Research assistant, a Launch planner and a Phlo for bugs. The bill stays the same. You only pay for the people.\n\nAbout the price of a lunch.\nhttps://neuphlo.com/pricing"
+  },
+  {
+    "id": "2131465156508962816",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131465156508962816",
+    "date": "2026-12-11T19:04:28.000Z",
+    "text": "Neuphlo Solo is €8 a month. About a couple of coffees.\n\nFor that you get unlimited Work, unlimited Pages, and Phlos that keep working after you close the window. Bring the AI you already pay for. No token markup.\n\nhttps://neuphlo.com/pricing"
+  },
+  {
+    "id": "2131427091853758605",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131427091853758605",
+    "date": "2026-12-11T16:33:13.000Z",
+    "text": "What is a Phlo? \n\nA teammate. Pronounced flow.\n\nAsk one a question in a Room. Make it Doer on a work item, and everyone sees who is on it. Then watch it move to Done.\n\nPhlos work in Neuphlo, with your team, on your machine.\nDownload for Mac or Linux: https://neuphlo.com/download https://x.com/NeuphloDK/status/2131427091853758605/video/1"
+  },
+  {
+    "id": "2131283394990321843",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131283394990321843",
+    "date": "2026-12-11T07:02:13.000Z",
+    "text": "The launch moves to Thursday in a chat thread, and by Monday half the team still plans for Tuesday. In a Neuphlo Room the Lead Phlo locks the date and turns it into Work with a status and an owner, person or Phlo.\n\nhttps://neuphlo.com/download"
+  },
+  {
+    "id": "2131283102362124382",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131283102362124382",
+    "date": "2026-12-11T07:01:03.000Z",
+    "text": "It is six o'clock and you close the window so you stop watching the agent think. The Phlo keeps going. Phlos run in the app on your computer and keep working after you close the window. Open it again when you are ready to review.\n\nhttps://neuphlo.com/download"
+  },
+  {
+    "id": "2131045297367163116",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131045297367163116",
+    "date": "2026-12-10T15:16:06.000Z",
+    "text": "Some jobs come back every week. Set them up as automations in Phlos and let a Phlo run them, instead of starting the same thread by hand again. https://neuphlo.com/download"
+  },
+  {
+    "id": "2131044950720594060",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131044950720594060",
+    "date": "2026-12-10T15:14:43.000Z",
+    "text": "One Phlo finishes the spec and hands it to the next, which picks up the code. You don't copy context between chats. https://neuphlo.com/download"
+  },
+  {
+    "id": "2131044899554312671",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131044899554312671",
+    "date": "2026-12-10T15:14:31.000Z",
+    "text": "Hit your Claude Code limit at 9 pm with the fix half done?\n\nIn Phlos you click Resume at reset. The thread continues on its own when the limit resets, and you review the diff in the morning.\n\nRuns on your Mac with your own Claude Code sign-in.\n\nDownload: https://neuphlo.com/download"
+  },
+  {
+    "id": "2131044768209666546",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131044768209666546",
+    "date": "2026-12-10T15:14:00.000Z",
+    "text": "Two bugs and a small feature at the same time. In Phlos every Code thread runs in its own copy of the code, so they don't trip over each other. When a branch is merged, Phlos cleans it up. Download for Mac: https://neuphlo.com/download"
+  },
+  {
+    "id": "2131043797437919322",
+    "platform": "x",
+    "account": "neuphlo",
+    "url": "https://x.com/NeuphloDK/status/2131043797437919322",
+    "date": "2026-12-10T15:10:08.000Z",
+    "text": "Meet Phlos: your team, your AI agents and your code in one app for your computer.\n\nAsk a Phlo, an AI teammate, in plain words. It reads your calendar, files Work items and starts Code threads with agents like Claude Code or Codex.\n\nDownload for Mac: https://neuphlo.com/download"
+  },
+  {
     "id": "2131003336094544313",
     "platform": "x",
     "account": "jan",
