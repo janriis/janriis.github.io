@@ -7,7 +7,7 @@ const { upcoming, past, undated } = await getTalkGroups();
 const hasAny = upcoming.length + past.length + undated.length > 0;
 ---
 
-<BaseLayout title="Talks" description="Conference talks and presentations.">
+<BaseLayout wide title="Talks" description="Conference talks and presentations.">
   <h1>Talks</h1>
   {!hasAny && <p>No talks yet.</p>}
 
